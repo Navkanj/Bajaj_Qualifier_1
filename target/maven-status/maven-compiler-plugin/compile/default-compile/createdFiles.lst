@@ -1,0 +1,6 @@
+com\example\bfh\dto\GenerateWebhookResponse.class
+com\example\bfh\dto\GenerateWebhookRequest.class
+com\example\bfh\BootApp.class
+com\example\bfh\service\SqlSolver.class
+com\example\bfh\service\BfhClient.class
+com\example\bfh\dto\SubmitRequest.class

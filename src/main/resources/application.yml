@@ -1,0 +1,7 @@
+bfh:
+  name: "Navkanj Sharma"          
+  regNo: "22BCE2506"         
+  email: "navkanj.sharma2022@vitstudent.ac.in" 
+  baseUrl: "https://bfhldevapigw.healthrx.co.in"
+  generatePath: "/hiring/generateWebhook/JAVA"
+  defaultSubmitPath: "/hiring/testWebhook/JAVA"
